@@ -1,18 +1,13 @@
-# Tupane | Plan Now. Pay Later. Together.
+<img src="https://raw.githubusercontent.com/use-tupane/.github/main/profile/assets/banner.png" alt="Tupane. A smarter way to pay." width="100%">
 
-Welcome to the official engineering hub for **Tupane**. We are building the next generation of financial coordination for Africa, starting with a transparent, community-driven Buy Now, Pay Later (BNPL) ecosystem.
+<br>
 
-### What is Tupane?
-The name **Tupane** reflects our core mission: *collaboration*. We provide a seamless bridge between merchants and consumers, offering flexible payment plans that empower growth without the traditional "debt trap" friction.
+Tupane is developing **Tupane Pay in 4**, a Buy Now, Pay Later service for shoppers in Zambia. Eligible customers will be able to pay in four parts at participating merchants.
 
----
+Eligibility checks apply. Availability is subject to launch.
 
-### Connect with Us
-We are always looking for visionary developers and partners to join the "Tupane Rhythm."
+[usetupane.com](https://usetupane.com) · [LinkedIn](https://linkedin.com/company/tupane) · [X](https://twitter.com/usetupane)
 
-- **Website:** [usetupane.com](https://usetupane.com)
-- **Twitter/X:** [@TupaneHQ](https://twitter.com/usetupane)
-- **LinkedIn:** [Tupane](https://linkedin.com/company/tupane)
+<br>
 
----
-> *"Financial empowerment isn't just about credit; it's about the plan."* — **The Tupane Team**
+<sub>Tupane Payments Limited · PACRA: 320261067671 · usetupane.com</sub>
